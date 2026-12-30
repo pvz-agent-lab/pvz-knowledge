@@ -3,4 +3,4 @@
 
 ## 案例分析
 
-- [走的快的巨人为什么要提前用小喷垫一下](cases/gargantuar-pad-slow.md) — 砸击硬直、速度重随（均值回归）、盈亏平衡距离、攻击框隔离与实操边界。
+- [快巨人提前垫小喷的机制与推演启发](cases/gargantuar-pad-slow.md) — 面向 LLM Agent 的概率型搜索启发、Python 期望收益计算器、栈位确定性与 EN 1051 实机验证记录。
