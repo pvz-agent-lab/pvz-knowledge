@@ -1,0 +1,30 @@
+{
+  "wiki": "wiki.pvz1.com",
+  "seeds": [
+    "https://wiki.pvz1.com/doku.php?do=index",
+    "https://wiki.pvz1.com/"
+  ],
+  "external_depth": null,
+  "budget": 50,
+  "delay": 2,
+  "timeout": 12,
+  "sites": {
+    "www.bilibili.com": {
+      "trailing_slash": "^/read/cv[0-9]+/?$",
+      "path": "^/(read/cv[0-9]+/?|opus/[0-9]+)$",
+      "body": "#read-article-holder, .article-holder, .opus-module-content, article"
+    },
+    "tieba.baidu.com": {
+      "parts": ".d_post_content",
+      "query": [
+        "pn"
+      ],
+      "path": "^/p/[0-9]+$",
+      "body": ".p_postlist, #j_p_postlist"
+    },
+    "www.pvz1.com": {
+      "path": "/timespace/.*[.]html",
+      "body": "main, article, .markdown-section"
+    }
+  }
+}
